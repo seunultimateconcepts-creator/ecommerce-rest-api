@@ -1,0 +1,242 @@
+# E-commerce REST API
+
+A scalable RESTful E-commerce API built with Node.js, Express.js, MongoDB, and Mongoose.
+
+This project demonstrates modern backend development practices including CRUD operations, filtering, searching, sorting, pagination, MongoDB aggregation, inventory management, and relational data using Mongoose.
+
+---
+
+## Features
+
+### Products
+- Create Product
+- Get All Products
+- Get Product by ID
+- Update Product
+- Delete Product
+
+### Categories
+- Create Category
+- Get All Categories
+- Get Category by ID
+- Update Category
+- Delete Category
+
+### Orders
+- Create Order
+- Get All Orders
+- Get Order by ID
+- Update Order
+- Delete Order
+
+### Product Search
+- Search by name
+- Filter by category
+- Filter by brand
+- Filter by price range
+- Filter by rating
+- Filter products in stock
+
+### Pagination
+- Page
+- Limit
+
+### Sorting
+- Price
+- Rating
+- Newest
+- Oldest
+
+### Dashboard Statistics
+- Total Products
+- Average Price
+- Highest Price
+- Lowest Price
+- Total Inventory Stock
+- Products by Category
+- Products by Brand
+- Inventory Value
+- Top Expensive Products
+
+### Inventory Management
+- Automatic stock reduction after order creation
+- Prevent ordering when stock is insufficient
+
+---
+
+## Technologies Used
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- dotenv
+
+---
+
+## Project Structure
+
+```
+ecommerce-api/
+│
+├── config/
+│   └── db.js
+│
+├── controllers/
+│   ├── productController.js
+│   ├── categoryController.js
+│   └── orderController.js
+│
+├── models/
+│   ├── Product.js
+│   ├── Category.js
+│   └── Order.js
+│
+├── routes/
+│   ├── productRoute.js
+│   ├── categoryRoute.js
+│   └── orderRoute.js
+│
+├── .env
+├── server.js
+└── package.json
+```
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/ecommerce-rest-api.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create a `.env` file
+
+```env
+PORT=4000
+MONGO_URI=your_mongodb_connection_string
+```
+
+Run the server
+
+```bash
+npm run dev
+```
+
+or
+
+```bash
+node server.js
+```
+
+---
+
+## API Endpoints
+
+### Products
+
+| Method | Endpoint |
+|---------|----------|
+| POST | /api/products |
+| GET | /api/products |
+| GET | /api/products/:id |
+| PUT | /api/products/:id |
+| DELETE | /api/products/:id |
+| GET | /api/products/dashboard |
+
+---
+
+### Categories
+
+| Method | Endpoint |
+|---------|----------|
+| POST | /api/categories |
+| GET | /api/categories |
+| GET | /api/categories/:id |
+| PUT | /api/categories/:id |
+| DELETE | /api/categories/:id |
+
+---
+
+### Orders
+
+| Method | Endpoint |
+|---------|----------|
+| POST | /api/orders |
+| GET | /api/orders |
+| GET | /api/orders/:id |
+| PUT | /api/orders/:id |
+| DELETE | /api/orders/:id |
+
+---
+
+## Query Parameters
+
+Example
+
+```
+GET /api/products?brand=Apple
+```
+
+```
+GET /api/products?category=categoryId
+```
+
+```
+GET /api/products?rating=4
+```
+
+```
+GET /api/products?minPrice=500&maxPrice=3000
+```
+
+```
+GET /api/products?search=iphone
+```
+
+```
+GET /api/products?sort=price
+```
+
+```
+GET /api/products?page=2&limit=5
+```
+
+---
+
+## Future Improvements
+
+- JWT Authentication
+- User Registration
+- Login
+- Role-Based Authorization
+- Refresh Tokens
+- Image Upload (Cloudinary)
+- Reviews & Ratings
+- Payment Integration
+- Wishlist
+- Shopping Cart
+- Order History
+- API Documentation (Swagger)
+
+---
+
+## Author
+
+**Oluwaseun David Olajide**
+
+Backend Developer
+
+GitHub:
+https://github.com/seunultimateconcepts-creator
+
+LinkedIn:
+https://linkedin.com/in/oluwaseun-olajide-594841228
